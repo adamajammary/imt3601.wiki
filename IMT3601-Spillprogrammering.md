@@ -9,3 +9,6 @@ https://github.com/adamajammary/imt3601/issues
 
 ## GIT Repository - GitHub
 https://github.com/adamajammary/imt3601.git
+
+## Group Assignment Spreadsheet - Confluence
+https://docs.google.com/spreadsheets/d/1cn_DCmW5xH3sw-So-0CEvkebjKs-6ROoOBNDPST_6ms/edit#gid=0
