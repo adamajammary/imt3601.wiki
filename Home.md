@@ -13,11 +13,11 @@ https://github.com/adamajammary/imt3601/issues
 https://github.com/adamajammary/imt3601.git
 
 ## GIT Branches - GitHub
-imt3601_adam_dev
-imt3601_magnus_dev
-imt3601_martin_dev
-imt3601_michael_dev
-imt3601_besar_dev
+imt3601_adam_dev  
+imt3601_magnus_dev  
+imt3601_martin_dev  
+imt3601_michael_dev  
+imt3601_besar_dev  
 
 ## Group Assignment Spreadsheet - Confluence
 https://docs.google.com/spreadsheets/d/1cn_DCmW5xH3sw-So-0CEvkebjKs-6ROoOBNDPST_6ms/edit#gid=0
