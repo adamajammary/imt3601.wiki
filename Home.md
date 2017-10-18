@@ -1,4 +1,4 @@
-# IMT3601 - Game Programming
+# IMT3601 - Game Programming - Animal Battle
 
 ## Design/Technical Document - Google Doc
 https://docs.google.com/document/d/1hGgQ92BgdIaxqv5a0UuZ_0So0NWIngnLuogAvuts7Ss/edit
