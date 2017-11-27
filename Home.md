@@ -1,5 +1,8 @@
 # IMT3601 - Game Programming - Animal Battle
 
+## Sprint Videos ##
+https://www.youtube.com/watch?v=Bv-5l5AA8BE&list=PLNizJAX2ZI3zP0JdWEwtZYHzuAYBtO3go
+
 ## Design/Technical Document - Google Doc
 https://docs.google.com/document/d/1hGgQ92BgdIaxqv5a0UuZ_0So0NWIngnLuogAvuts7Ss/edit
 
