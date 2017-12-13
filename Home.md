@@ -18,3 +18,20 @@ imt3601_magnus_dev
 imt3601_martin_dev  
 imt3601_michael_dev  
 imt3601_besar_dev  
+
+## PEGI Rating ##
+
+[PEGI - Pan European Game Information](http://www.pegi.info/en/index/id/33/)
+
+![PEGI 12](http://www.pegi.info/en/index/id/33/media/img/322.gif)
+
+Videogames that show violence of a slightly more graphic nature towards fantasy character and/or non graphic violence towards human-looking characters or recognisable animals, as well as videogames that show nudity of a slightly more graphic nature would fall in this age category. Any bad language in this category must be mild and fall short of sexual expletives.
+
+![Violence](http://www.pegi.info/en/index/id/33/media/img/276.gif)
+
+Game contains depictions of violence
+
+![Online gameplay](http://www.pegi.info/en/index/id/33/media/img/274.gif)
+
+Game can be played online
+
